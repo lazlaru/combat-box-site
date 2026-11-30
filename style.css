@@ -18,6 +18,8 @@ main.wide { max-width: 900px; text-align: center; }
 .hero { display: block; width: 100%; height: auto; border-radius: 12px; margin: 0 0 28px; border: 1px solid var(--line); }
 p.lede { max-width: 600px; margin: 0 auto 26px; }
 .soon { display: inline-block; padding: 10px 20px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); font-weight: 600; font-size: 16px; }
+.free { max-width: 600px; margin: 18px auto 0; color: var(--muted); }
+.free strong { color: var(--fg); }
 .facts { list-style: none; padding: 0; margin: 30px auto; max-width: 640px; text-align: left; }
 .facts li { padding: 8px 0 8px 26px; position: relative; border-bottom: 1px solid rgba(255, 255, 255, .06); }
 .facts li::before { content: "✦"; position: absolute; left: 0; color: var(--accent); }
